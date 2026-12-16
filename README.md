@@ -54,13 +54,13 @@ kernel - **Random Forest - Convolutional Neural Network (CNN).**
 
 **Technologies and Libraries:**
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- TensorFlow / Keras
+- Python.
+- NumPy.
+- Pandas.
+- Matplotlib.
+- Seaborn.
+- Scikit-learn.
+- TensorFlow / Keras.
 
 **Conclusion:**
 
